@@ -22,6 +22,7 @@ export default {
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'],
+                heading: ['Outfit', 'sans-serif'],
             },
             animation: {
                 'glow': 'glow 2s ease-in-out infinite alternate',
